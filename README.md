@@ -89,7 +89,7 @@ You can read a [full sample report](https://payhip.com/pgdevtools/sample-report)
 
 ## Good to know
 
-I built this with the help of AI tools. The tests run on Windows, Mac and Linux: `npm test`
+I built this with the help of AI tools. The tests pass on Windows and Linux. The Mac test has not finished yet. To run them yourself: `npm test`
 
 This repository is generated from the source of the full set, so please open an issue instead of a pull request.
 
